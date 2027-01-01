@@ -6000,4 +6000,4 @@ const modelValidation = {
     }
   ]
 };
-const lastUpdated = "DEC 31";
+const lastUpdated = "JAN 01";
